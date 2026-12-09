@@ -4,7 +4,7 @@ Aplikasi web statis untuk latihan literasi digital: baca materi singkat, kerjaka
 
 ## Menjalankan
 
-Disarankan disajikan lewat HTTP agar perilakunya sama dengan saat di-deploy. Aplikasi tidak memerlukan build step.
+Disarankan untuk menggunakan HTTP agar perilakunya sama dengan saat di-deploy. Aplikasi tidak memerlukan build step.
 
 ```bash
 python3 -m http.server 8000
