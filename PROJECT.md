@@ -23,7 +23,7 @@ Buka http://localhost:8000.
 
 - `index.html`, `styles.css`, `app.js` — aplikasi (vanilla, global `window.MATERI`).
 - `data/materi.js` — 8 materi, 30 soal, 4 topik.
-- `openspec/` — proposal/design/specs/tasks untuk change `literasi-digital-app`.
+- `openspec/` — perencanaan lokal (tidak di-commit; ada di `.gitignore`).
 
 ## Jebakan
 

@@ -30,3 +30,6 @@ GEMINI.md
 # Umum
 *.log
 .DS_Store
+
+# OpenSpec (lokal saja)
+openspec/
