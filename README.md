@@ -58,3 +58,7 @@ Progress bisa dihapus dari halaman **Progress** lewat tombol *Hapus progress* (d
 - Tanpa CDN, font eksternal, atau dependency npm; aman dijalankan offline.
 - Urutan katalog diacak Fisher–Yates sekali per sesi. Tombol *Acak ulang* mengocok ulang tanpa reload.
 - Hasil kuis diumumkan lewat `aria-live="polite"`; semua kontrol punya label dan bisa dicapai dengan Tab.
+
+### Credit
+
+Gibran Fathur Rohman | 4125031
