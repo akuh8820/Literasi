@@ -20,8 +20,9 @@ Buka http://localhost:8000.
 - Push ke `main` = deploy otomatis; build Pages selesai ±30 detik.
 - Shell ini butuh token eksplisit sebelum `gh`/`git push`:
   ```bash
-  export GH_TOKEN=$(awk '/oauth_token:/{print $2; exit}' ~/.config/gh/hosts.yml)
+  export GH_TOKEN=$(gh auth token)
   ```
+  (`gh` membaca `$XDG_CONFIG_HOME/gh/hosts.yml`, bukan `~/.config/gh/hosts.yml`; token lama di sana bisa 401.)
 - Cek status: `gh api repos/akuh8820/Literasi/pages/builds/latest --jq '{status,error:.error.message}'`
 
 ## Verifikasi
