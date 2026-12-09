@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Latihan literasi digital: baca materi soal hoaks, privasi, etika, dan jejak digital, kerjakan kuis, lalu pantau progress belajarmu.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#fbf8f1">
+  <title>Literasi Digital — Latihan membaca dunia digital</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMiAzMic+PHJlY3Qgd2lkdGg9JzMyJyBoZWlnaHQ9JzMyJyByeD0nNycgZmlsbD0nIzFhMTcxMicvPjxwYXRoIGQ9J00xMSA4djE0aDEwJyBmaWxsPSdub25lJyBzdHJva2U9JyNmYmY4ZjEnIHN0cm9rZS13aWR0aD0nMy4yJyBzdHJva2UtbGluZWNhcD0nc3F1YXJlJy8+PHJlY3QgeD0nNycgeT0nMjUnIHdpZHRoPScxOCcgaGVpZ2h0PScyLjYnIHJ4PScxLjMnIGZpbGw9JyNiMjNhMWUnLz48L3N2Zz4=">
+</head>
+<body>
+  <a class="skip-link" href="#konten">Langsung ke konten</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#/katalog" aria-label="Literasi Digital, kembali ke katalog">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span class="brand-text">Literasi <span class="brand-accent">Digital</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a class="nav-link" href="#/katalog" data-nav="katalog">Katalog</a>
+        <a class="nav-link" href="#/progress" data-nav="progress">Progress</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten" tabindex="-1">
+    <!-- ============ KATALOG ============ -->
+    <section class="view" id="view-katalog" aria-labelledby="katalog-title">
+      <div class="hero">
+        <div class="wrap">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Latihan mandiri · Literasi digital</p>
+          <h1 id="katalog-title" tabindex="-1">Baca dulu, <em class="hl">baru percaya</em>.</h1>
+          <p class="lead">Empat topik yang paling sering luput—hoaks, privasi, etika, dan jejak digital—diringkas jadi bacaan singkat dan kuis tiga menit. Skor terbaikmu tersimpan di perangkat ini.</p>
+          <ul class="topic-rail" aria-label="Topik yang tersedia">
+            <li><span aria-hidden="true">01</span>Hoaks</li>
+            <li><span aria-hidden="true">02</span>Privasi</li>
+            <li><span aria-hidden="true">03</span>Etika Digital</li>
+            <li><span aria-hidden="true">04</span>Jejak Digital</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="wrap catalog">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Katalog</p>
+            <h2>Pilih materi</h2>
+          </div>
+          <div class="section-tools">
+            <p class="count" id="catalog-count">Memuat materi…</p>
+            <button class="btn btn-ghost" id="shuffle-btn" type="button">
+              <svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 6h3.6c1.5 0 2.9.8 3.8 2l3.2 4c.9 1.2 2.3 2 3.8 2H21"/>
+                <path d="M3 18h3.6c1.5 0 2.9-.8 3.8-2l3.2-4c.9-1.2 2.3-2 3.8-2H21"/>
+                <path d="M18 2.5 20.5 5 18 7.5M18 15.5 20.5 18 18 20.5"/>
+              </svg>
+              Acak ulang
+            </button>
+          </div>
+        </div>
+
+        <ul class="card-grid" id="catalog-grid"></ul>
+
+        <div class="empty" id="catalog-empty" hidden>
+          <p class="empty-mark" aria-hidden="true">※</p>
+          <h3>Materi belum termuat</h3>
+          <p>Data materi tidak ditemukan atau masih kosong. Muat ulang halaman ini setelah berkas <code>data/materi.js</code> tersedia.</p>
+        </div>
+      </div>
+    </section>
+    <!-- ============ MATERI ============ -->
+    <section class="view" id="view-materi" hidden>
+      <div class="wrap page">
+        <div class="reading" id="materi-content"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROGRESS ============ -->
+    <section class="view" id="view-progress" aria-labelledby="progress-title" hidden>
+      <div class="wrap page">
+        <div class="page-head">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Ringkasan</p>
+          <h1 id="progress-title" tabindex="-1">Progress belajar</h1>
+          <p class="lead">Semua angka di halaman ini dihitung dari kuis yang sudah kamu kerjakan di perangkat ini. Tidak ada akun, tidak ada server.</p>
+        </div>
+
+        <div class="stats" id="progress-summary"></div>
+
+        <div class="section-head progress-head">
+          <div>
+            <p class="kicker">Per materi</p>
+            <h2>Skor kamu</h2>
+          </div>
+          <button class="btn btn-ghost btn-quiet" id="reset-btn" type="button">Hapus progress</button>
+        </div>
+
+        <ul class="progress-list" id="progress-list"></ul>
+
+        <div class="empty" id="progress-empty" hidden>
+          <p class="empty-mark" aria-hidden="true">○</p>
+          <h3>Belum ada skor tersimpan</h3>
+          <p>Kerjakan satu kuis dulu. Setelah itu skor, jumlah materi selesai, dan rata-rata akan muncul di sini.</p>
+          <a class="btn btn-primary" href="#/katalog">Buka katalog</a>
+        </div>
+
+        <p class="storage-note" id="storage-note" hidden>Penyimpanan browser tidak tersedia. Progress tetap bisa dikerjakan, tetapi hanya bertahan selama tab ini terbuka.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Literasi Digital <span aria-hidden="true">·</span> Proyek mata kuliah</p>
+      <p>Progress disimpan lokal di browser ini.</p>
+    </div>
+  </footer>
+
+  <div id="live-region" class="sr-only" role="status" aria-live="polite"></div>
+
+  <dialog id="reset-dialog" aria-labelledby="reset-title" aria-describedby="reset-desc">
+    <div class="dialog-card">
+      <p class="kicker">Konfirmasi</p>
+      <h2 id="reset-title">Hapus seluruh progress?</h2>
+      <p id="reset-desc">Skor, status selesai, dan riwayat percobaan akan dihapus dari perangkat ini. Tindakan ini tidak bisa dibatalkan.</p>
+      <div class="dialog-actions">
+        <button class="btn btn-ghost" id="reset-cancel" type="button">Batal</button>
+        <button class="btn btn-danger" id="reset-confirm" type="button">Ya, hapus progress</button>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="noscript-note">Aplikasi ini membutuhkan JavaScript. Aktifkan JavaScript di browser, lalu muat ulang halaman.</p>
+  </noscript>
+
+  <script src="data/materi.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
