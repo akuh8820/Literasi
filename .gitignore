@@ -1,3 +1,32 @@
+# AI tooling / agent files (jangan masuk repo)
 .opencode/
+.claude/
+.codex/
+.cursor/
+.cursorrules
+.windsurf/
+.gemini/
+.antigravity/
+.continue/
+.cline/
+.roo/
+.qwen/
+.kiro/
+.specstory/
+.llm/
+llm/
+.mcp.json
+opencode.json
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.copilot/
+.github/copilot-instructions.md
+.aider*
+*.aider
+.aichat*
+*.chatgpt
+
+# Umum
 *.log
 .DS_Store
